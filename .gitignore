@@ -1,0 +1,14 @@
+# Logs
+*.log
+
+# Private files
+.env
+*.key
+*.pem
+secrets/
+
+# Ignore contents of these directories to avoid pushing personal scripts
+pending/*
+!pending/.gitkeep
+history/*
+!history/.gitkeep
